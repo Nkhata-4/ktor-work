@@ -8,6 +8,8 @@ fun Application.configureRouting() {
     routing {
         get("/") {
             // Write code to generate a response here
+            val roll = DieRoll(4)
+            call.respond(roll)
         }
     }
 }
